@@ -26,4 +26,4 @@ FocusBeat is a productivity web app that helps users manage daily tasks, stay fo
 
 ```bash
 npm install
-npm run dev
+npm run dev# FocusBeat
